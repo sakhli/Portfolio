@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+:root {
+  --aurora-1: #00f2fe;
+  --aurora-2: #4facfe;
+  --aurora-3: #7028e4;
+  --aurora-4: #e5b2ca;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased selection:bg-cyan-500/30;
+  overflow-x: hidden;
+}
+
+.aurora-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: radial-gradient(circle at 20% 30%, rgba(0, 242, 254, 0.15) 0%, transparent 50%),
+              radial-gradient(circle at 80% 70%, rgba(112, 40, 228, 0.15) 0%, transparent 50%),
+              radial-gradient(circle at 50% 50%, rgba(79, 172, 254, 0.1) 0%, transparent 70%);
+  filter: blur(80px);
+}
+
+.glass {
+  @apply bg-white/5 backdrop-blur-xl border border-white/10;
+}
+
+.glass-hover {
+  @apply hover:bg-white/10 transition-all duration-300;
+}
+
